@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="m4p_homebrands.php" source-language="en-US" target-language="en-US" datatype="plaintext">
+    <body>
+      <trans-unit id="8e1896ed6d78a7c83690626197907755">
+        <source>A scrolling strip of active producer logos with a link to the producer list.</source>
+        <target state="final">A scrolling strip of active producer logos with a link to the producer list.</target>
+      </trans-unit>
+      <trans-unit id="41614afb9b1de2351fed919aa090c45c">
+        <source>Enter a number greater than zero.</source>
+        <target state="final">Enter a number greater than zero.</target>
+      </trans-unit>
+      <trans-unit id="cf284e08d73e84670f9314977dbf1004">
+        <source>Home producers</source>
+        <target state="final">Home producers</target>
+      </trans-unit>
+      <trans-unit id="4adb8e59da9783f3c2455d16b4a30c24">
+        <source>Most producers in the strip</source>
+        <target state="final">Most producers in the strip</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target state="final">Save</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target state="final">Settings</target>
+      </trans-unit>
+      <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
+        <source>Settings saved.</source>
+        <target state="final">Settings saved.</target>
+      </trans-unit>
+      <trans-unit id="46ecd1d38709df89536e253470175a7c">
+        <source>The strip shows active producers alphabetically. Logos are set in Catalog → Brands &amp; Suppliers; without a logo the name shows.</source>
+        <target state="final">The strip shows active producers alphabetically. Logos are set in Catalog → Brands &amp; Suppliers; without a logo the name shows.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

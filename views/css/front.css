@@ -1,0 +1,34 @@
+/*
+ * m4p_homebrands
+ *
+ * @author    Modules4Presta <contact@modules4presta.io>
+ * @copyright 2026 Nice Code sp. z o.o. (Modules4Presta)
+ * @license   https://opensource.org/licenses/MIT MIT License
+ */
+/* Base layout of the section; a theme sets the type and colours. */
+/* A grid or flex item: without min-width it grows to the width of the whole logo track. */
+.m4p-brands { min-width: 0; }
+.m4p-brands__head { display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; margin-bottom: 24px; }
+.m4p-brands__title { margin: 0; }
+.m4p-brands__all { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; white-space: nowrap; }
+.m4p-brands__marquee { --marquee-fade: 120px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--marquee-fade), #000 calc(100% - var(--marquee-fade)), transparent); mask-image: linear-gradient(90deg, transparent, #000 var(--marquee-fade), #000 calc(100% - var(--marquee-fade)), transparent); }
+.m4p-brands__track { display: flex; width: max-content; will-change: transform; }
+.m4p-brands__set { display: flex; gap: 56px; margin: 0; padding: 0 28px; list-style: none; }
+.m4p-brands__logo { display: grid; place-items: center; width: 152px; height: 88px; font-weight: 600; text-align: center; text-decoration: none; filter: grayscale(1); opacity: .75; transition: filter .2s, opacity .2s; }
+.m4p-brands__logo img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
+.m4p-brands__logo:is(:hover, :focus-visible) { filter: none; opacity: 1; }
+.m4p-brands__logo:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+
+/* Reduced motion: the strip stands still and scrolls by hand. */
+.m4p-brands__marquee.is-static { overflow-x: auto; scrollbar-width: none; }
+.m4p-brands__marquee.is-static .m4p-brands__set[aria-hidden] { display: none; }
+
+@media (max-width: 719px) {
+  .m4p-brands__marquee { --marquee-fade: 48px; }
+  .m4p-brands__set { gap: 32px; padding: 0 16px; }
+  .m4p-brands__logo { width: 120px; height: 72px; font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .m4p-brands__logo { transition: none; }
+}

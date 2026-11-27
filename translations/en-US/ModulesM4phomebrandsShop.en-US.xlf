@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="views/templates/hook/brands.tpl" source-language="en-US" target-language="en-US" datatype="plaintext">
+    <body>
+      <trans-unit id="40d2d6f5a1dfde1a3b5ba2a70377fa0f">
+        <source>Producers</source>
+        <target state="final">Producers</target>
+      </trans-unit>
+      <trans-unit id="fdfee7ee434df18893b2fd48fef40882">
+        <source>All producers</source>
+        <target state="final">All producers</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
