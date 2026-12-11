@@ -6,7 +6,8 @@
  * @license   https://opensource.org/licenses/MIT MIT License
  */
 /**
- * Logo strips ([data-marquee] > track > two identical sets) scroll left to right at a steady speed.
+ * Logo strips ([data-marquee] > track > identical sets) scroll left to right at a steady speed; a set
+ * narrower than the strip is repeated until the loop has no gap.
  * Mouse hover and keyboard focus ease the motion to a stop; focus also shifts the focused logo out of
  * the faded edge. Off-screen the strip does not animate; with reduced motion it stands still and
  * scrolls by hand. Loaded deferred in the head, so a theme that delays bottom scripts does not hold it.
@@ -32,6 +33,10 @@
     var visible = false;
 
     function width() { return set.getBoundingClientRect().width; }
+    function fill() {
+      var sets = 1 + Math.ceil(root.clientWidth / Math.max(width(), 1));
+      while (track.children.length < sets) { track.appendChild(track.lastElementChild.cloneNode(true)); }
+    }
     function draw() { track.style.transform = 'translate3d(' + (x - width()) + 'px,0,0)'; }
 
     function frame(time) {
@@ -40,6 +45,7 @@
       velocity += ((hold ? 0 : SPEED_PX_S) - velocity) * (1 - Math.exp(-dt / EASE_S));
       x += velocity * dt;
       if (!hold) { x %= width(); }
+      fill();
       draw();
       raf = visible ? window.requestAnimationFrame(frame) : 0;
     }
