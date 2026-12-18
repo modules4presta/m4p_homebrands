@@ -4,6 +4,19 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [2.1.0] - 2026-12-15
+
+### Added
+- New settings page: module header with state tiles (section, producers in the strip, logos), Producers and Heading
+  tabs, and a save bar that counts changed fields.
+- Each producer is ticked or unticked for the strip; a new producer shows until it is unticked.
+- The section title and the link text to all producers are settings per language; empty hides that part.
+- Strip speed: slow, normal, fast, or still and scrolled by hand.
+
+### Changed
+- `upgrade/upgrade-2.1.0.php` unticks the producers beyond the former "Most producers in the strip" number and
+  stores the title and link text shown so far.
+
 ## [2.0.1] - 2026-12-11
 
 ### Fixed
