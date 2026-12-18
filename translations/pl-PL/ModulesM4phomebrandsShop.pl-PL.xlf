@@ -6,10 +6,6 @@
         <source>Producers</source>
         <target state="final">Producenci</target>
       </trans-unit>
-      <trans-unit id="fdfee7ee434df18893b2fd48fef40882">
-        <source>All producers</source>
-        <target state="final">Wszyscy producenci</target>
-      </trans-unit>
     </body>
   </file>
 </xliff>

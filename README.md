@@ -20,20 +20,22 @@ current without editing.
 
 ## What the module does
 
-The module adds a strip to `displayHome` with the active producers in alphabetical order: the logo,
-or the name when a producer has no logo, and a link to the producer list.
+The module adds a strip to `displayHome` with the ticked producers in alphabetical order: the logo,
+or the name when a producer has no logo, under an optional title and link to the producer list.
 
 ### Key features
 
 - **Producers** – the active brands, alphabetically, with their logo from **Catalog → Brands & Suppliers**; a producer without a logo shows its name
-- **Motion** – the strip moves at a steady speed; mouse hover and keyboard focus ease it to a stop, and focus brings the logo out of the faded edge
+- **Choice of producers** – each producer is ticked or unticked in the settings; a new producer shows until it is unticked
+- **Heading per language** – the section title and the link text to all producers, each optional
+- **Motion** – the strip moves at the chosen speed (slow, normal, fast) or stands still; mouse hover and keyboard focus ease it to a stop, and focus brings the logo out of the faded edge
 - **Calm by default** – it stands still off-screen; with reduced motion it does not move and scrolls by hand
 - **Base layout and motion** – `views/css/front.css` and `views/js/front.js`, loaded on the home page only
 
-### Few producers, uninstalling
+### Hidden parts, uninstalling
 
-The strip shows the active producers up to the set number, 24 by default. Uninstalling the module
-deletes its one setting; producers and logos are not touched.
+Without a ticked producer the section is hidden; an empty title or link text hides that part. Uninstalling
+the module deletes its settings; producers and logos are not touched.
 
 ## Compatibility
 
@@ -45,8 +47,8 @@ deletes its one setting; producers and logos are not touched.
 | Multistore | The setting is saved in the shop context of the back office |
 | Themes | Works with any theme – a template, a base layout and the motion script ship in the module; style the `.m4p-brands__*` classes to match the theme |
 
-The module performs no core overrides and adds no database tables; its setting is one row in
-`configuration` (`M4P_HOMEBRANDS_LIMIT`).
+The module performs no core overrides and adds no database tables; its settings are rows in
+`configuration` (`M4P_HOMEBRANDS_*`).
 
 ## Installation
 
@@ -56,9 +58,15 @@ The module performs no core overrides and adds no database tables; its setting i
 
 ## Configuration options
 
+The page opens with the module state: whether the section shows on the home page, how many producers are in the
+strip and how many of them have a logo. **Producers** holds the list of producers and the strip speed; **Heading**
+the section title and the link text.
+
 | Setting | Description |
 |---|---|
-| **Most producers in the strip** | 24 by default. |
+| **Shown producers** | All active producers, alphabetically; an unticked producer leaves the strip. |
+| **Speed** | Slow, normal (default), fast, or still and scrolled by hand. |
+| **Title, link text** | Per language; empty hides the title or the link. |
 
 ## Frequently asked questions
 
@@ -69,7 +77,7 @@ From the producer images in **Catalog → Brands & Suppliers**; a producer witho
 Yes. Hover or keyboard focus stops it, and with reduced motion set in the system it does not move at all.
 
 **Can I undo the installation?**
-Yes. Uninstalling deletes the module setting; producers and their logos stay.
+Yes. Uninstalling deletes the module settings; producers and their logos stay.
 
 ---
 

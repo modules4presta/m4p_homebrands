@@ -6,7 +6,8 @@
  * @license   https://opensource.org/licenses/MIT MIT License
  */
 /**
- * Logo strips ([data-marquee] > track > identical sets) scroll left to right at a steady speed; a set
+ * Logo strips ([data-marquee] > track > identical sets) scroll left to right at the speed of data-speed
+ * (pixels per second, 0 stands still); a set
  * narrower than the strip is repeated until the loop has no gap.
  * Mouse hover and keyboard focus ease the motion to a stop; focus also shifts the focused logo out of
  * the faded edge. Off-screen the strip does not animate; with reduced motion it stands still and
@@ -15,7 +16,7 @@
 (function () {
   'use strict';
 
-  var SPEED_PX_S = 36;
+  var DEFAULT_SPEED_PX_S = 36;
   var EASE_S = 0.28;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -23,10 +24,11 @@
     var track = root.firstElementChild;
     var set = track && track.firstElementChild;
     if (!set) { return; }
-    if (reduce) { root.classList.add('is-static'); return; }
+    var speed = root.hasAttribute('data-speed') ? parseFloat(root.getAttribute('data-speed')) || 0 : DEFAULT_SPEED_PX_S;
+    if (reduce || speed <= 0) { root.classList.add('is-static'); return; }
 
     var x = 0;
-    var velocity = SPEED_PX_S;
+    var velocity = speed;
     var last = 0;
     var raf = 0;
     var hold = false;
@@ -42,7 +44,7 @@
     function frame(time) {
       var dt = Math.min((time - (last || time)) / 1000, 0.05);
       last = time;
-      velocity += ((hold ? 0 : SPEED_PX_S) - velocity) * (1 - Math.exp(-dt / EASE_S));
+      velocity += ((hold ? 0 : speed) - velocity) * (1 - Math.exp(-dt / EASE_S));
       x += velocity * dt;
       if (!hold) { x %= width(); }
       fill();

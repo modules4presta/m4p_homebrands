@@ -6,21 +6,9 @@
         <source>A scrolling strip of active producer logos with a link to the producer list.</source>
         <target state="final">Przewijany pasek z logo aktywnych producentów i linkiem do ich listy.</target>
       </trans-unit>
-      <trans-unit id="41614afb9b1de2351fed919aa090c45c">
-        <source>Enter a number greater than zero.</source>
-        <target state="final">Wpisz liczbę większą od zera.</target>
-      </trans-unit>
       <trans-unit id="cf284e08d73e84670f9314977dbf1004">
         <source>Home producers</source>
         <target state="final">Producenci na stronie głównej</target>
-      </trans-unit>
-      <trans-unit id="4adb8e59da9783f3c2455d16b4a30c24">
-        <source>Most producers in the strip</source>
-        <target state="final">Najwięcej producentów w pasku</target>
-      </trans-unit>
-      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
-        <source>Save</source>
-        <target state="final">Zapisz</target>
       </trans-unit>
       <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
         <source>Settings</source>
@@ -30,9 +18,217 @@
         <source>Settings saved.</source>
         <target state="final">Zapisano.</target>
       </trans-unit>
-      <trans-unit id="46ecd1d38709df89536e253470175a7c">
-        <source>The strip shows active producers alphabetically. Logos are set in Catalog → Brands &amp; Suppliers; without a logo the name shows.</source>
-        <target state="final">Pasek pokazuje aktywnych producentów alfabetycznie. Logo ustawia się w Katalog → Marki i dostawcy; bez logo pokaże się nazwa.</target>
+      <trans-unit id="09818009d264c49633fa294aae652e54">
+        <source>A producer without a logo shows its name</source>
+        <target>Producent bez logo pokazuje nazwę</target>
+      </trans-unit>
+      <trans-unit id="bf63ae61aa02920eb0a46413929e06de">
+        <source>A strip of producer logos on the home page with a link to all producers.</source>
+        <target>Pasek z logo producentów na stronie głównej z linkiem do wszystkich producentów.</target>
+      </trans-unit>
+      <trans-unit id="9510953eb4d5ab459734e52eae7dd27f">
+        <source>Add producers in the catalogue</source>
+        <target>Dodaj producentów w katalogu</target>
+      </trans-unit>
+      <trans-unit id="6d40e8615f710293bd4229e7c7881ac6">
+        <source>Add the logo to the producer</source>
+        <target>Dodaj logo u producenta</target>
+      </trans-unit>
+      <trans-unit id="2e44a5afa5ff6afd4479bc765f034763">
+        <source>Changed fields: %count%</source>
+        <target>Zmienione pola: %count%</target>
+      </trans-unit>
+      <trans-unit id="c112bb3542e98308d12d5ecb10a67abc">
+        <source>Changes</source>
+        <target>Zmiany</target>
+      </trans-unit>
+      <trans-unit id="b9f5c797ebbf55adccdd8539a65a0241">
+        <source>Disabled</source>
+        <target>Wyłączony</target>
+      </trans-unit>
+      <trans-unit id="98313f623bb6f464b9a154eca0b99bf3">
+        <source>Discard changes</source>
+        <target>Odrzuć zmiany</target>
+      </trans-unit>
+      <trans-unit id="5b6cf869265c13af8566f192b4ab3d2a">
+        <source>Documentation</source>
+        <target>Dokumentacja</target>
+      </trans-unit>
+      <trans-unit id="ce2c8aed9c2fa0cfbed56cbda4d8bf07">
+        <source>Empty</source>
+        <target>Pusty</target>
+      </trans-unit>
+      <trans-unit id="aaa64ffb7fd7fac45a954fbe05f82a97">
+        <source>Empty languages: %count%</source>
+        <target>Puste języki: %count%</target>
+      </trans-unit>
+      <trans-unit id="77760705b0499c302bc3f1c5a176c804">
+        <source>Empty: the section has no title.</source>
+        <target>Puste pole: sekcja bez tytułu.</target>
+      </trans-unit>
+      <trans-unit id="00d23a76e43b46dae9ec7aa9dcbebb32">
+        <source>Enabled</source>
+        <target>Włączony</target>
+      </trans-unit>
+      <trans-unit id="e16b5b7f26f54214445cbe38d72c2828">
+        <source>Fast</source>
+        <target>Szybko</target>
+      </trans-unit>
+      <trans-unit id="b5575ccbb46aebc720b22100e45be3f1">
+        <source>Field language</source>
+        <target>Język pola</target>
+      </trans-unit>
+      <trans-unit id="c18403eaa3188813f628bb7c917f03e8">
+        <source>Filled in</source>
+        <target>Wypełniony</target>
+      </trans-unit>
+      <trans-unit id="5999b8900bb8b90cfa1af137d355ff14">
+        <source>Fine</source>
+        <target>W porządku</target>
+      </trans-unit>
+      <trans-unit id="0101316665d4f82adaa26d86fbbb2d6e">
+        <source>Heading</source>
+        <target>Nagłówek</target>
+      </trans-unit>
+      <trans-unit id="6a26f548831e6a8c26bfbbd9f6ec61e0">
+        <source>Help</source>
+        <target>Pomoc</target>
+      </trans-unit>
+      <trans-unit id="7b19b37e7fc3dfe3c3e1ad5b84c7f565">
+        <source>Home page</source>
+        <target>Strona główna</target>
+      </trans-unit>
+      <trans-unit id="6361ba7e207ef96fc49836ed0b63699c">
+        <source>Hovering or focusing a logo stops the strip. A visitor who has reduced motion set in the system sees a still strip.</source>
+        <target>Najechanie na logo albo przejście do niego klawiaturą zatrzymuje pasek. Osoba z ograniczonym ruchem ustawionym w systemie widzi pasek bez ruchu.</target>
+      </trans-unit>
+      <trans-unit id="a82be0f551b8708bc08eb33cd9ded0cf">
+        <source>Information</source>
+        <target>Informacja</target>
+      </trans-unit>
+      <trans-unit id="2ada7b483f52be3afc92b8d3b07896d9">
+        <source>Logos</source>
+        <target>Logo</target>
+      </trans-unit>
+      <trans-unit id="47ce62915ed55c7b8da0539e747b84a7">
+        <source>Module state</source>
+        <target>Stan modułu</target>
+      </trans-unit>
+      <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
+        <source>No</source>
+        <target>Nie</target>
+      </trans-unit>
+      <trans-unit id="960b44c579bc2f6818d2daaf9e4c16f0">
+        <source>Normal</source>
+        <target>Normalnie</target>
+      </trans-unit>
+      <trans-unit id="40d2d6f5a1dfde1a3b5ba2a70377fa0f">
+        <source>Producers</source>
+        <target>Producenci</target>
+      </trans-unit>
+      <trans-unit id="eb6725b074b06b1a5b1bbaf44482c083">
+        <source>Producers in the strip</source>
+        <target>Producenci w pasku</target>
+      </trans-unit>
+      <trans-unit id="daa6b483e9f6ca081ec7e0b4a352f9e9">
+        <source>Save changes</source>
+        <target>Zapisz zmiany</target>
+      </trans-unit>
+      <trans-unit id="eedf6b8bfc83284c3294ec4b38188e8a">
+        <source>Saving…</source>
+        <target>Zapisywanie…</target>
+      </trans-unit>
+      <trans-unit id="3b4836a97d69d11cad15c98b1756d9a7">
+        <source>Section heading</source>
+        <target>Nagłówek sekcji</target>
+      </trans-unit>
+      <trans-unit id="7fb6efa2424344c83e2f9547666b1168">
+        <source>Section hidden</source>
+        <target>Sekcja ukryta</target>
+      </trans-unit>
+      <trans-unit id="4ca85b15ad8b5dd6f21e10f2be351a7c">
+        <source>Section shown</source>
+        <target>Sekcja widoczna</target>
+      </trans-unit>
+      <trans-unit id="4c41e0bd957698b58100a5c687d757d9">
+        <source>Select all</source>
+        <target>Zaznacz wszystkie</target>
+      </trans-unit>
+      <trans-unit id="42ffc0d055dd635b2658500500851838">
+        <source>Selected %checked% of %total%</source>
+        <target>Zaznaczono %checked% z %total%</target>
+      </trans-unit>
+      <trans-unit id="6e72e32f4ccabf5cfa242bdd16e2bf51">
+        <source>Shown alphabetically. A new producer shows in the strip until it is unticked here. A producer without a logo shows its name; the logo is added in Catalog &gt; Brands &amp; Suppliers.</source>
+        <target>Kolejność alfabetyczna. Nowy producent pojawia się w pasku, dopóki nie zostanie tu odznaczony. Producent bez logo pokazuje nazwę; logo dodaje się w Katalog &gt; Marki i dostawcy.</target>
+      </trans-unit>
+      <trans-unit id="efa5397985b8609a5dbeb430a4bcadd3">
+        <source>Slow</source>
+        <target>Wolno</target>
+      </trans-unit>
+      <trans-unit id="44877c6aa8e93fa5a91c9361211464fb">
+        <source>Speed</source>
+        <target>Tempo</target>
+      </trans-unit>
+      <trans-unit id="ba978d624e59f6139aec30314e1ebf49">
+        <source>Still, scrolled by hand</source>
+        <target>Bez ruchu, przewijany ręcznie</target>
+      </trans-unit>
+      <trans-unit id="f9aa195872374a725e41bba74fd3ce10">
+        <source>Strip motion</source>
+        <target>Ruch paska</target>
+      </trans-unit>
+      <trans-unit id="e7044e7aaadd9881abfc0af85524ee04">
+        <source>Text of the link to all producers</source>
+        <target>Tekst linku do wszystkich producentów</target>
+      </trans-unit>
+      <trans-unit id="c0eb9e192a65a7d4cb6f18a0ff5d4eb9">
+        <source>The link leads to the producer list of the shop. Empty: no link.</source>
+        <target>Link prowadzi do listy producentów sklepu. Puste pole: bez linku.</target>
+      </trans-unit>
+      <trans-unit id="67c91fe1d7936fe255c75c2c688a4af5">
+        <source>The section is not shown</source>
+        <target>Sekcja nie jest wyświetlana</target>
+      </trans-unit>
+      <trans-unit id="a9ce50edf0929a0e8fcf084ff0003b9d">
+        <source>The shop has no active producers. Add them in Catalog &gt; Brands &amp; Suppliers.</source>
+        <target>Sklep nie ma aktywnych producentów. Dodaj ich w Katalog &gt; Marki i dostawcy.</target>
+      </trans-unit>
+      <trans-unit id="6b5315790dd37329981df7485920014a">
+        <source>Tick at least one producer</source>
+        <target>Zaznacz co najmniej jednego producenta</target>
+      </trans-unit>
+      <trans-unit id="b78a3223503896721cca1303f776159b">
+        <source>Title</source>
+        <target>Tytuł</target>
+      </trans-unit>
+      <trans-unit id="092671d6fbcfa9171424fcc805c6ac4a">
+        <source>Up to date</source>
+        <target>Aktualna wersja</target>
+      </trans-unit>
+      <trans-unit id="0d86333ae2b21542e7f43adba70744af">
+        <source>Updates: not checked</source>
+        <target>Aktualizacje: nie sprawdzono</target>
+      </trans-unit>
+      <trans-unit id="93cba07454f06a4a960172bbd6e2a435">
+        <source>Yes</source>
+        <target>Tak</target>
+      </trans-unit>
+      <trans-unit id="0c0e4f478b4d865c11aa1fa2f0e0f044">
+        <source>no logo</source>
+        <target>bez logo</target>
+      </trans-unit>
+      <trans-unit id="fdba4746e8ed1ba8694393b0be6848c3">
+        <source>of %total%</source>
+        <target>z %total%</target>
+      </trans-unit>
+      <trans-unit id="83cb5b4f508d836f2b84b9e856a4f487">
+        <source>Version %version% available</source>
+        <target>Dostępna wersja %version%</target>
+      </trans-unit>
+      <trans-unit id="7be3408e309b7f5d62a095bec25837b4">
+        <source>Shown producers</source>
+        <target>Widoczni producenci</target>
       </trans-unit>
     </body>
   </file>
